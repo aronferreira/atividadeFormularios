@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header></header>
+    <main>
+        <form action="/action_page.php" autocomplete="on">
+            <label for="nome">Nome do Passageiro</label><br>
+            <input type="text" id="Nome" name="Nome"><br>
+            <br>
+            <label for="destino">Selecione o seu destino!</label><br>
+            <select name="destino" id="destino">
+                <option value="ribeiraoPreto">Ribeirão Preto</option>
+                <option value="saoJoseCampos">São José dos Campos</option>
+                <option value="tangamandapio">Tangamandápio</option>
+            </select>
+
+            <br>
+            <br>
+
+            <label for="dataIda">Insira a data de ida</label><br>
+            <input type="datetime-local" name="dataIda" id="dataIda"><br>
+            <br>
+            <label for="dataVolta">Insira a data de volta</label><br>
+            <input type="datetime-local" name="dataVolta" id="dataVolta"><br>
+            <br>
+            
+            <label for="qntPassageiros">Quantidade de passageiros (mínimo 1 e máximo 8):</label><br>
+            <input type="number" name="qntPassageiros" id="qntPassageiros" min="1" max="8">
+
+            <p>Escolha o seu assento:</p>
+            <label for="corredor">Corredor</label>
+            <input type="radio" name="escolhaAssento" id="corredor" value="Corredor">
+
+            <label for="janela">Janela</label>
+            <input type="radio" name="escolhaAssento" id="janela" value="Janela">
+
+            <label for="meio">Meio</label>
+            <input type="radio" name="escolhaAssento" id="meio" value="Meio">
+
+
+            <br>
+            <br>
+            <input type="submit" value="Confirmar Reserva">
+        </form>
+    </main>
+</body>
+</html>

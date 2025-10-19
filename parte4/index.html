@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header></header>
+    <main>
+        <form action="/action_page.php" autocomplete="on">
+            <fieldset>
+                <legend>Faça seu Pedido</legend>
+                <label for="nome">Nome do cliente</label><br>
+                <input type="text" id="Nome" name="Nome" required><br>
+                <br>
+                <label for="destino">Selecione o seu lanche!</label><br>
+                <select name="lanche" id="lanche">
+                    <option value="xBurguer">X-Burguer</option>
+                    <option value="baconSalada">Bacon com salada</option>
+                    <option value="xSalada">X-Salada</option>
+                </select>  
+                <br>
+                <p>Aceita acompanhamento?</p>
+                <label for="batata">Batata</label>
+                <input type="checkbox" name="batata" id="batata">
+                <label for="refrigerante">Refrigerante</label>
+                <input type="checkbox" name="refrigerante" id="refrigerante">
+                <label for="sobremesa">Sobremesa</label>
+                <input type="checkbox" name="sobremesa" id="sobremesa">
+                <br>
+                <br>
+                <label for="observacoes">Observações para o pedido:</label><br>
+                <textarea name="observacoes" id="observacoes" rows="5" cols="21"></textarea>
+
+                <br>
+                <br>
+                <input type="submit" value="Enviar Pedido">
+             </fieldset>
+        </form>
+    </main>
+</body>
+</html>
